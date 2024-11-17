@@ -7,6 +7,7 @@ HIGH LEVEL CONFLICTS
 * These conflicts do not have to be addressed immediately, but can be dealt with at the players leisure, or not at all
 * It amounts to the players being able to travel anywhere quickly
 
+
 * Inner-circle: 2 rat families-- Lucheeseano and Curdlioni are vying for control of NRC, and the players have found them at a critical juncture in their power struggle
   * a rat hit is planned on the Curdlioni family, intent on removing the "Rat Father"-- Velvito Curdlioni-- from acquiring the power he has been positioning his family to take
   * The Curdlioni family is weakened, but if their business deals and negotiations are allowed to take place, they could be the new leaders of New Rat City, uniting all rats together to complete the intricate cellar pipeline
