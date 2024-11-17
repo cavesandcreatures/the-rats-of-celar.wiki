@@ -9,7 +9,9 @@ CONFLICTS
   * The Curdlioni family is weakened, but if their business deals and negotiations are allowed to take place, they could be the new leaders of New Rat City, uniting all rats together to complete the intricate cellar pipeline
   * The Lucheeseano family has been in power since the cellar pipeline started, and have been outsourcing the work to SCAB goblins who cost less than rats
   * Under the Lucheeseano's rule, rats aren't making fair wages, and the pipeline's quality has suffered, though it is getting finished faster
-
+* The players can choose whether to get involved in the politics, and assist either (or both) families in their quest for power, allowing their influence to spread across the Sword Coast
+  * Helping the Curdlioni's results in unifying all rats, and improves the quality of their projects
+  * Helping the Lucheeseano's results in faster completion of projects, but lower quality
 
 TODO
 ---
