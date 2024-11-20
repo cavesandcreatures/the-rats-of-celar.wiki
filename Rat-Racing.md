@@ -17,3 +17,4 @@ Mechanics
 Resources
 ---
 * https://www.reddit.com/r/DnDBehindTheScreen/comments/9hk7m6/putting_mario_kart_into_dd_aka_how_to_run_a/
+  * At the end of every team’s turn, the DM rolls d6 equal to speed, so if your players are going +3 Speed, roll 3d6. For every 1 or 2 that shows, the car takes damage
