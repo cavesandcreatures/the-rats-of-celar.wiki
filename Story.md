@@ -36,7 +36,7 @@ TODO
 
 SEGUE FROM CNC
 ---
-* The rats in the tavern cellar are surveying it to see what they have to knock down for their byway
+* A couple of rats in the tavern cellar are surveying it to see what they have to knock down for their byway
   * They had hired the goblins to do this, but the goblins got sidetracked
   * The rats align with the Lucheeseano family (who wants to outsource labor)
 * They could ask the players to complete the job, thereby getting them access to NRC
