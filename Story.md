@@ -40,6 +40,9 @@ SEGUE FROM CNC
   * They had hired the goblins to do this, but the goblins got sidetracked
   * The rats align with the Lucheeseano family (who wants to outsource labor)
 * They could ask the players to complete the job, thereby getting them access to NRC
+  * The players will need to convince McWiki and the barkeep to let the rats construct a tunnel there
+  * Promise NO CATS in the tavern, and they will be able to collect a share of the tolls from visiting rats
+  * 
 
 RESOURCES
 ---
