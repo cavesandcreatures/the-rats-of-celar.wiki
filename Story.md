@@ -32,3 +32,11 @@ TODO
 * What advantages can the players get if they help the rats?
   * The rats could send the players on a quest to "prep" an Inn somewhere, with something dangerous waiting for them
 * Famous rat names: Splinter, Rizzo, Templeton, Walt, John Ratzinberger, Fink
+
+
+SEGUE FROM CNC
+---
+* The rats in the tavern cellar are surveying it to see what they have to knock down for their byway
+  * They had hired the goblins to do this, but the goblins got sidetracked
+  * The rats align with the Lucheeseano family (who wants to outsource labor)
+* They could ask the players to complete the job, thereby getting them access to NRC
