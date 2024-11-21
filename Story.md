@@ -40,3 +40,7 @@ SEGUE FROM CNC
   * They had hired the goblins to do this, but the goblins got sidetracked
   * The rats align with the Lucheeseano family (who wants to outsource labor)
 * They could ask the players to complete the job, thereby getting them access to NRC
+
+RESOURCES
+---
+* [Construction Terms](https://www.csusm.edu/pdc/standards-and-regulations/buildingstandards/glossary-of-construction-terms.pdf)
