@@ -12,6 +12,14 @@
 * Rats with hardhats and metal lunch boxes are scurrying about, working in the mines and excavating new paths
 * Rats at desks are processing paperwork: contracts with tavern owners for new tunnels, paperwork for contractors such as the goblins
 
+## Districts
+### Shopping
+...
+
+### Entertainment
+* Players can go to RNL or "Raturday Night Live" at 30 Rock-a-fell-a Plaza to see live rat comedy
+* [Rat Sinatra](Rat-Sinatra) can book the players a gig here if they want to win over one of the families
+
 
 ## Files
 ![u8575578974_An_underground_colony_of_rats_who_have_built_a_vast_31964528-6fb1-437b-a97b-17003a70d884](https://github.com/user-attachments/assets/389574c8-c474-4c31-92f6-a39e13194c36)
