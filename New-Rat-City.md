@@ -18,7 +18,7 @@
 
 ### Entertainment
 * Players can go to RNL or "Raturday Night Live" at 30 Rock-a-fell-a Plaza to see live rat comedy
-* [Rat Signawtra](Rat-Signawtra) can book the players a gig here if they want to win over one of the families
+* [Frank Signawtra](Frank-Signawtra) can book the players a gig here if they want to win over one of the families
 
 
 ## Files
