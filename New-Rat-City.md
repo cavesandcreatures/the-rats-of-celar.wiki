@@ -7,7 +7,8 @@
 
 ## Inside New Rat City
 * A bustling network of tunnels, bridges, and caves, all connected to walkways around the inside of the cave
-* There are shops here, mostly of cheese-related products
+  * There are shops here, mostly for cheese and cheese accessories
+  * Rat-themed weapons can be purchased
 * Rats with hardhats and metal lunch boxes are scurrying about, working in the mines and excavating new paths
 * Rats at desks are processing paperwork: contracts with tavern owners for new tunnels, paperwork for contractors such as the goblins
 
