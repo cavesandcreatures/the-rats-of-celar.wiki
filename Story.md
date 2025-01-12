@@ -10,7 +10,7 @@ HIGH LEVEL CONFLICTS
 ---
 
 * Inner-circle: 2 rat families-- Lucheeseano and Curdlioni-- are vying for control of NRC, and the players have found them at a critical juncture in their power struggle
-  * a rat hit is planned on the Curdlioni family, intent on removing the "Rat Father"-- Velvito Curdlioni-- from acquiring the power he has been positioning his family to take
+  * a rat hit is planned on the Curdlioni family, intent on removing the "Ratfather"-- Velvito Curdlioni-- from acquiring the power he has been positioning his family to take
   * The Curdlioni family is weakened, but if their business deals and negotiations are allowed to take place, they could be the new leaders of New Rat City, uniting all rats together to complete the intricate cellar pipeline
   * The Lucheeseano family has been in power since the cellar pipeline started, and have been outsourcing the work to SCAB goblins who cost less than rats
   * Under the Lucheeseano's rule, rats aren't making fair wages, and the pipeline's quality has suffered, though it is getting finished faster
