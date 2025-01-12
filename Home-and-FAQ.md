@@ -7,5 +7,5 @@ Welcome to New Rat City! A bustling network of tunnels, bridges, and caves, all 
 * The rats use a compass and the "n-number of steps" method to map a 1-to-1 route from the roads on the surface to the tunnels they build underground
 
 
-## How did the rats learn to talk, mine, and map?
+### How did the rats learn to talk, mine, and map?
 * They were experimented on by a wizard at WHAM (Wizard's House of [Awaken](https://roll20.net/compendium/dnd5e/Awaken) Magic), and the rats are his secret
