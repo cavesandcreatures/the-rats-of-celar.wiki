@@ -8,5 +8,6 @@ Some construction workers were sent to a new tunnel to finalize a contract, but 
 * A bunch of noise can be heard all around the players, and then suddenly a wall of the cave bursts open
   * As the dust settles, a small rock mole pops its head out. The players might think this is what was making all the noise.
   * Then behind the small mole, a giant mole shows up, and the battle begins
-* makes it way more interesting if the moles pop up throughout the cave
+* makes it way more interesting if the moles pop up throughout the battle
   * Like whack-a-mole
+* players will have to fight the [moles](moles) to move on!
