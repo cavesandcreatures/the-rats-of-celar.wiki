@@ -1,4 +1,5 @@
 * Players work cooperatively to drive a racecar
+* Kind of like a combination of Galaxy Trucker and Heat
 * Cars can be built, giving them strengths and weaknesses on various stats
   * Speed (might remove: everyone wants to go fast)
   * Acceleration
