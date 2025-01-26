@@ -6,7 +6,9 @@ STR 5, DEX 5, CON 10, INT 7, WIS 5, CHA 12
 
 Personality
 -----------
-Sounds like Frank Sinatra, and has ties to the local mafia. Can help the players win over one of the rat families and be allowed into their inner circle.
+* Sounds like Frank Sinatra, and has ties to the local mafia
+  * Can command a group of thugs
+* Can help the players win over one of the rat families and be allowed into their inner circle
 
 Related Quests
 --------------
