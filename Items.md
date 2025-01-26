@@ -13,5 +13,10 @@ New Rat City offers lots of shopping, and has many items! Players will encounter
 * Whatever you write on this scroll will disappear, and then reappear written with the words spelled backwards.
 
 ## Potions
-* Small healing potion (1d4 + 2) -- 5 gp
-* Large healing potions (2d6 + 4) -- 10 gp
+### Small healing potion
+* 5 GP
+* heals 1d4 + 2
+
+### Large healing potions 
+* 10 GP
+* 2d6 + 4
