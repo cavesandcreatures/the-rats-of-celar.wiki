@@ -6,3 +6,10 @@ New Rat City offers lots of shopping, and has many items! Players will encounter
 * The scroll will know the answer, but the owner must guess the correct order of letters or numbers to reveal it.
 * The scroll will highlight any correct characters in the wrong place with a yellow hue.
 * The scroll will highlight any correct characters in the right place with a green hue.
+
+## llorcS fo srettel sdrawkcab
+* Whatever you write on this scroll will disappear, and then reappear written with the words spelled backwards.
+
+## Potions
+* Small healing potion (1d4 + 2) -- 5 gp
+* Large healing potions (2d6 + 4) -- 10 gp
