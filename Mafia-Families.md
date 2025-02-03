@@ -9,8 +9,9 @@ The players can choose whether to get involved in the politics, and assist eithe
 * The Curdlionis may promise a future of order and stability for New Rat City, offering the players a sense of control in an otherwise chaotic environment
   * The city’s structure might become more organized, with a strong focus on governance, discipline, and law enforcement
   * If the players value order, this choice might make the city safer and more predictable, leading to fewer random encounters and more opportunity to plan strategic moves
-* **Dark Secret:** The Curdlioni's mass produce a food item that is extemely popular, tasty, packed full of vitamins, and inexpensive. However, it is harvested from OTHER RATS!
-  * Like "soylent green" for rats, or protein bars from Snowpiercer
+### Dark Secret
+ * The Curdlioni's mass produce a food item that is extemely popular, tasty, packed full of vitamins, and inexpensive. However, it is harvested from OTHER RATS!
+    * Like "soylent green" for rats, or protein bars from Snowpiercer
 
 ## Helping the Lucheeseano's
 * **Innovative technologies, freedom and independence, unpredictable but rewarding future, social upheaval and rebellion**
@@ -23,6 +24,9 @@ The players can choose whether to get involved in the politics, and assist eithe
   * They could create their own team of excavators, forge alliances with other creative minds, or form underground resistance groups that challenge the Curdlionis’ dominance
 * If the Lucheeseanos win, the city might become a place where freedom thrives, with fewer rules, more open-ended quests, and less centralized control
   * This could lead to a more dynamic and unpredictable setting, with more room for spontaneous adventures and exploration.
+
+### Dark Secret
+* TODO
 
 ## Outcomes for Either
 * Once one of the families is gone, the players can purchase/take the newly abandoned dwelling for themselves
