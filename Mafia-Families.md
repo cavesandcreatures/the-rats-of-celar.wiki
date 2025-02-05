@@ -33,11 +33,9 @@ The players can choose whether to get involved in the politics, and assist eithe
 
 
 ## TODO 
-```
 A Third Option - The Players' Choice:
 Rather than making a clear-cut decision, the players could also uncover secrets about both families during their quests that create a moral dilemma. Maybe one family is hiding a dark secret that the players can use to blackmail them, or they might discover that the real problem in New Rat City isn't the families themselves but some external force or forgotten ancient evil tied to the excavations that could threaten the entire city.
 
 You could even offer a third path where the players seek to unite the families or force a balance of power that preserves both the Curdlionis’ stability and the Lucheeseanos’ freedom, leading to an intriguing future where the two families are forced to cooperate.
 
 Each decision should feel impactful, reshaping the future of New Rat City, and offering the players choices that are tailored to their playstyle—whether they prefer order, freedom, power, or chaos!
-```
