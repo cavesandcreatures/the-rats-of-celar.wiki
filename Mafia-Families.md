@@ -26,7 +26,10 @@ The players can choose whether to get involved in the politics, and assist eithe
   * This could lead to a more dynamic and unpredictable setting, with more room for spontaneous adventures and exploration.
 
 ### Dark Secret
-* TODO
+* They are brainwashing the contractors who they bring in to help build the tunnels
+  * Clockwork Orange/The Master style
+  * They're seating them all in a secret cave, deep within one of the tunnels, and using unconventional (and some conventional) methods to torture and control them
+  * They're preparing them to be a sleeper-agent army that will be awoken to destroy the Curdlioni family, and then take over NRC
 
 ## Outcomes for Either
 * Once one of the families is gone, the players can purchase/take the newly abandoned dwelling for themselves
